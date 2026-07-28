@@ -1,0 +1,170 @@
+{
+  "repository": "arunmvp/modern-admin-dashboard-template",
+  "mtverse": "https://www.mtverse.dev",
+  "uiLibrary": "https://ui.mtverse.dev",
+  "sourcePolicy": "preview-only-no-source-code",
+  "templates": [
+    {
+      "title": "Aurora Free Vite Admin Dashboard Template",
+      "slug": "aurora-admin-dashboard-template",
+      "category": "Dashboard Kits",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/aurora-admin-dashboard-template",
+      "download": "https://www.mtverse.dev/templates/aurora-admin-dashboard-template",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/aurora-admin-dashboard-template/aurora-admin-dashboard-template-7084162953.png"
+    },
+    {
+      "title": "BrainCode - AI-Powered Code Generation",
+      "slug": "braincode-ai-powered-code-generation",
+      "category": "HTML",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/braincode-ai-powered-code-generation",
+      "download": "https://www.mtverse.dev/templates/braincode-ai-powered-code-generation",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/html/saas-previews/braincode-ai-powered-code-generation/braincode-ai-powered-code-generation-1166204226.jpg"
+    },
+    {
+      "title": "CloudFlow - Workflow Automation for Modern Teams",
+      "slug": "cloudflow-workflow-automation-for-modern-teams",
+      "category": "HTML",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/cloudflow-workflow-automation-for-modern-teams",
+      "download": "https://www.mtverse.dev/templates/cloudflow-workflow-automation-for-modern-teams",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/html/saas-previews/cloudflow-workflow-automation-for-modern-teams/cloudflow-workflow-automation-for-modern-teams-1812376187.jpg"
+    },
+    {
+      "title": "CurveAI - AI Customer Experience Platform",
+      "slug": "curveai-ai-customer-experience-platform",
+      "category": "HTML",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/curveai-ai-customer-experience-platform",
+      "download": "https://www.mtverse.dev/templates/curveai-ai-customer-experience-platform",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/html/saas-previews/curveai-ai-customer-experience-platform/curveai-ai-customer-experience-platform-5233337770.jpg"
+    },
+    {
+      "title": "DataSync - Enterprise Data Synchronization Platform",
+      "slug": "datasync-enterprise-data-synchronization-platform",
+      "category": "HTML",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/datasync-enterprise-data-synchronization-platform",
+      "download": "https://www.mtverse.dev/templates/datasync-enterprise-data-synchronization-platform",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/html/saas-previews/datasync-enterprise-data-synchronization-platform/datasync-enterprise-data-synchronization-platform-8239717474.jpg"
+    },
+    {
+      "title": "FlowHub - Simple Project Management for Teams",
+      "slug": "flowhub-simple-project-management-for-teams",
+      "category": "HTML",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/flowhub-simple-project-management-for-teams",
+      "download": "https://www.mtverse.dev/templates/flowhub-simple-project-management-for-teams",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/html/saas-previews/flowhub-simple-project-management-for-teams/flowhub-simple-project-management-for-teams-2313126134.jpg"
+    },
+    {
+      "title": "GrowthLab - Growth Marketing Agency",
+      "slug": "growthlab-growth-marketing-agency",
+      "category": "HTML",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/growthlab-growth-marketing-agency",
+      "download": "https://www.mtverse.dev/templates/growthlab-growth-marketing-agency",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/html/agency-previews/growthlab-growth-marketing-agency/growthlab-growth-marketing-agency-0518702579.jpg"
+    },
+    {
+      "title": "Helios Pro - Next.js Admin & Dashboard UI Kit",
+      "slug": "helios-pro",
+      "category": "Dashboard Kits",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/helios-pro",
+      "download": "https://www.mtverse.dev/templates/helios-pro",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/helios-pro/Screenshot-2026-06-29-191003-6730647041.png"
+    },
+    {
+      "title": "InvestRealty - Real Estate Investment Platform",
+      "slug": "investrealty-real-estate-investment-platform",
+      "category": "HTML",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/investrealty-real-estate-investment-platform",
+      "download": "https://www.mtverse.dev/templates/investrealty-real-estate-investment-platform",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/html/real-estate-previews/investrealty-real-estate-investment-platform/investrealty-real-estate-investment-platform-3383650803.jpg"
+    },
+    {
+      "title": "Nexus CMS Basic Free Next.js Dashboard Template",
+      "slug": "nexus-cms-basic-dashboard-template",
+      "category": "Dashboard Kits",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/nexus-cms-basic-dashboard-template",
+      "download": "https://www.mtverse.dev/templates/nexus-cms-basic-dashboard-template",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/nexus-cms-basic-dashboard-template/nexus-cms-basic-dashboard-template-4168092357.png"
+    },
+    {
+      "title": "StreamPro - Professional Live Streaming Platform",
+      "slug": "streampro-professional-live-streaming-platform",
+      "category": "HTML",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/streampro-professional-live-streaming-platform",
+      "download": "https://www.mtverse.dev/templates/streampro-professional-live-streaming-platform",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/html/saas-previews/streampro-professional-live-streaming-platform/streampro-professional-live-streaming-platform-3102462942.jpg"
+    },
+    {
+      "title": "SyncTeam - Team Collaboration & File Sync",
+      "slug": "syncteam-team-collaboration-file-sync",
+      "category": "HTML",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/syncteam-team-collaboration-file-sync",
+      "download": "https://www.mtverse.dev/templates/syncteam-team-collaboration-file-sync",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/html/saas-previews/syncteam-team-collaboration-file-sync/syncteam-team-collaboration-file-sync-2980203391.jpg"
+    },
+    {
+      "title": "TaskVault - Secure Task & Password Management",
+      "slug": "taskvault-secure-task-password-management",
+      "category": "HTML",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/taskvault-secure-task-password-management",
+      "download": "https://www.mtverse.dev/templates/taskvault-secure-task-password-management",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/html/saas-previews/taskvault-secure-task-password-management/taskvault-secure-task-password-management-6427014860.jpg"
+    },
+    {
+      "title": "VisionAI - Intelligent Image Analysis API",
+      "slug": "visionai-intelligent-image-analysis-api",
+      "category": "HTML",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/visionai-intelligent-image-analysis-api",
+      "download": "https://www.mtverse.dev/templates/visionai-intelligent-image-analysis-api",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/html/saas-previews/visionai-intelligent-image-analysis-api/visionai-intelligent-image-analysis-api-4566024231.jpg"
+    },
+    {
+      "title": "WellVital - Your Health Companion",
+      "slug": "wellvital-your-health-companion",
+      "category": "HTML",
+      "price": "Free",
+      "preview": "https://www.mtverse.dev/preview/wellvital-your-health-companion",
+      "download": "https://www.mtverse.dev/templates/wellvital-your-health-companion",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/html/healthcare-previews/wellvital-your-health-companion/wellvital-your-health-companion-2089216891.jpg"
+    },
+    {
+      "title": "Lumière - Premium Fullstack Ecommerce Platform",
+      "slug": "lumiere-ecommerce",
+      "category": "Ecommerce",
+      "price": "$12",
+      "preview": "https://www.mtverse.dev/preview/lumiere-ecommerce",
+      "download": "https://www.mtverse.dev/templates/lumiere-ecommerce",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/lumiere-ecommerce/Screenshot-2026-06-29-165516-7600440163.png"
+    },
+    {
+      "title": "Mat Dash Next.js Admin Dashboard Template",
+      "slug": "mat-dash-nextjs-admin-dashboard-template",
+      "category": "Dashboard Kits",
+      "price": "$12",
+      "preview": "https://www.mtverse.dev/preview/mat-dash-nextjs-admin-dashboard-template",
+      "download": "https://www.mtverse.dev/templates/mat-dash-nextjs-admin-dashboard-template",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/mat-dash-nextjs-admin-dashboard-template/mat-dash-nextjs-admin-dashboard-template-5590399037.png"
+    },
+    {
+      "title": "MT Box Enterprise Next.js SaaS Admin Dashboard Template",
+      "slug": "mt-box-enterprise-nextjs-dashboard-template",
+      "category": "Dashboard Kits",
+      "price": "$12",
+      "preview": "https://www.mtverse.dev/preview/mt-box-enterprise-nextjs-dashboard-template",
+      "download": "https://www.mtverse.dev/templates/mt-box-enterprise-nextjs-dashboard-template",
+      "image": "https://pub-59d1b450736b455084e9eebc2ed27f14.r2.dev/templates/dashboard-previews/mt-box-enterprise-nextjs-dashboard-template/mt-box-enterprise-nextjs-dashboard-template-0406654103.png"
+    }
+  ]
+}
